@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Collins Wawire</title>
+    <!-- googlefonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+
+  <!-- fontawesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+     <style>
+       .contact-section {
+         min-height: calc(100vh - 70px);
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         padding: 55px 0 70px;
+       }
+
+       .contact-section h1 {
+         padding-bottom: 10px;
+       }
+
+       .contact-intro {
+         max-width: 680px;
+         padding-bottom: 35px;
+       }
+
+       .contact-card {
+         max-width: 680px;
+         border: 1px solid rgba(63, 162, 246, 0.35);
+         border-radius: 12px;
+         padding: 32px;
+         background: rgba(63, 162, 246, 0.04);
+       }
+
+       .contact-card h3 {
+         padding-bottom: 24px;
+       }
+
+       .contact-details {
+         display: grid;
+         gap: 16px;
+       }
+
+       .contact-details a,
+       .contact-details span {
+         color: lightgray;
+         font-size: 1.05rem;
+         line-height: 1.5;
+       }
+
+       .contact-details i {
+         width: 28px;
+         color: #3FA2F6;
+       }
+
+       .contact-details a:hover {
+         color: #3FA2F6;
+       }
+
+       @media (max-width: 900px) {
+         .contact-section {
+           justify-content: flex-start;
+         }
+       }
+     </style>
+   </head>
+   <body>
+    <!-- header section -->
+  <header id="header">
+    <div class="left-section">
+      <a class="logo" href="#">COLLINS.</a>
+    </div>
+
+    <nav>
+      <a class="nav-item" href="index.html">Home</a>
+      <a class="nav-item" href="services.html">Service</a>
+      <a class="nav-item" href="projects.html">Projects</a>
+      <a class="nav-item" href="about.html">About</a>
+      <a class="nav-item active" href="contact.html">Contacts</a>
+    </nav>
+
+  </header>
+
+  <main class="contact-section">
+    <h1>Contact Me</h1>
+    <p class="contact-intro">
+      Have a project or opportunity in mind? Reach out to Collins Wawire directly.
+    </p>
+
+    <article class="contact-card">
+      <h3>Collins Wawire</h3>
+      <div class="contact-details">
+        <a href="https://wa.me/254796943289" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          +254 796 943 289 (WhatsApp)
+        </a>
+        <a href="mailto:collinswawire060@gmail.com">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          collinswawire060@gmail.com
+        </a>
+      </div>
+    </article>
+  </main>
+  <footer id="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 Collins Wawire. All rights reserved.</p>
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://www.facebook.com/CollinsWise" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://github.com/mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.youtube.com/@mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.tiktok.com/@mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://wa.me/254796943289" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

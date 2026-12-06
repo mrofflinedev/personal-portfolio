@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Collins Wawire</title>
+    <!-- googlefonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+
+  <!-- fontawesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .services-section {
+      min-height: calc(100vh - 70px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 55px 0 70px;
+    }
+
+    .services-section h1 {
+      padding-bottom: 10px;
+    }
+
+    .services-intro {
+      max-width: 760px;
+      padding-bottom: 35px;
+    }
+
+    .service-card {
+      max-width: 760px;
+      border: 1px solid rgba(63, 162, 246, 0.35);
+      border-radius: 12px;
+      padding: 32px;
+      background: rgba(63, 162, 246, 0.04);
+    }
+
+    .service-card h3 {
+      padding-bottom: 16px;
+    }
+
+    .service-card p {
+      padding-bottom: 20px;
+    }
+
+    .service-card ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 24px;
+    }
+
+    .service-card li {
+      color: lightgray;
+      line-height: 1.5;
+    }
+
+    .service-card li::before {
+      content: "✓";
+      color: #3FA2F6;
+      margin-right: 10px;
+    }
+
+    @media (max-width: 900px) {
+      .service-card ul {
+        grid-template-columns: 1fr;
+      }
+
+      .services-section {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+    <!-- header section -->
+  <header id="header">
+    <div class="left-section">
+      <a class="logo" href="#">COLLINS.</a>
+    </div>
+
+    <nav>
+      <a class="nav-item" href="index.html">Home</a>
+      <a class="nav-item active" href="services.html">Service</a>
+      <a class="nav-item" href="projects.html">Projects</a>
+      <a class="nav-item" href="about.html">About</a>
+      <a class="nav-item" href="contact.html">Contacts</a>
+    </nav>
+
+  </header>
+
+  <main class="services-section">
+    <h1>My Services</h1>
+    <p class="services-intro">
+      Practical digital solutions built with strong engineering, clear business thinking, and real-world usability.
+    </p>
+
+    <article class="service-card">
+      <h3>Full-Stack Web Development</h3>
+      <p>
+        I design and build responsive, secure, and scalable web applications using Python and Django, with clean HTML/CSS interfaces and MySQL-backed data systems. My approach combines modern software development with analytical thinking shaped by my Economics with IT studies and experience with public finance and revenue systems.
+      </p>
+      <ul>
+        <li>Custom websites and web applications</li>
+        <li>Backend development with Django</li>
+        <li>Responsive HTML/CSS interfaces</li>
+        <li>MySQL database integration</li>
+        <li>Git-based version control</li>
+        <li>Deployment to Vercel</li>
+      </ul>
+    </article>
+  </main>
+  <footer id="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 Collins Wawire. All rights reserved.</p>
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://www.facebook.com/CollinsWise" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://github.com/mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.youtube.com/@mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.tiktok.com/@mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://wa.me/254796943289" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

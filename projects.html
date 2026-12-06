@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Collins Wawire</title>
+    <!-- googlefonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+
+  <!-- fontawesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .projects-section {
+      min-height: calc(100vh - 70px);
+      padding: 55px 0 70px;
+    }
+
+    .projects-section h1 {
+      padding-bottom: 10px;
+    }
+
+    .projects-intro {
+      max-width: 760px;
+      padding-bottom: 35px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      border: 1px solid rgba(63, 162, 246, 0.35);
+      border-radius: 12px;
+      padding: 28px;
+      background: rgba(63, 162, 246, 0.04);
+    }
+
+    .project-card h3 {
+      font-size: 1.35rem;
+      padding-bottom: 12px;
+    }
+
+    .project-card p {
+      padding-bottom: 20px;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .project-links a {
+      color: #3FA2F6;
+      font-weight: 600;
+      border: 1px solid #3FA2F6;
+      border-radius: 7px;
+      padding: 9px 14px;
+      transition: background-color 0.12s, color 0.12s;
+    }
+
+    .project-links a:hover {
+      background-color: #3FA2F6;
+      color: #000;
+    }
+
+    @media (max-width: 900px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+    <!-- header section -->
+  <header id="header">
+    <div class="left-section">
+      <a class="logo" href="#">COLLINS.</a>
+    </div>
+
+    <nav>
+      <a class="nav-item" href="index.html">Home</a>
+      <a class="nav-item" href="services.html">Service</a>
+      <a class="nav-item active" href="projects.html">Projects</a>
+      <a class="nav-item" href="about.html">About</a>
+      <a class="nav-item" href="contact.html">Contacts</a>
+    </nav>
+
+  </header>
+
+  <main class="projects-section">
+    <h1>Selected Projects</h1>
+    <p class="projects-intro">
+      A selection of web applications, APIs, integrations, and portfolio builds created through hands-on development and continuous learning.
+    </p>
+
+    <div class="projects-grid">
+      <article class="project-card">
+        <h3>PulseRoute</h3>
+        <p>
+          A JavaScript web project exploring clean user experiences and practical routing concepts.
+        </p>
+        <div class="project-links">
+          <a href="https://pulse-route-xi.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          <a href="https://github.com/mrofflinedev/PulseRoute" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>Cipher API & Frontend</h3>
+        <p>
+          A connected Cipher project family covering backend APIs, frontend interfaces, JavaScript tools, and cipher logic.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/mrofflinedev/Cipherapi" target="_blank" rel="noopener noreferrer">API</a>
+          <a href="https://github.com/mrofflinedev/CIPHERBACKEND_FRONTEND" target="_blank" rel="noopener noreferrer">Frontend</a>
+          <a href="https://github.com/mrofflinedev/cipherjs" target="_blank" rel="noopener noreferrer">CipherJS</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>M-Pesa Integrations</h3>
+        <p>
+          Payment integration experiments designed to explore M-Pesa workflows, API communication, and practical transaction tools.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/mrofflinedev/mpesa-bridge" target="_blank" rel="noopener noreferrer">M-Pesa Bridge</a>
+          <a href="https://github.com/mrofflinedev/MpesaIntergration" target="_blank" rel="noopener noreferrer">Integration</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>Hospital Management System</h3>
+        <p>
+          A domain-focused application exploring healthcare workflows, data organization, and management-system interfaces.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/mrofflinedev/Hospital-management-system" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>Coastal Breeze Hotel</h3>
+        <p>
+          A hospitality-focused website experience featuring brand presentation and responsive customer-facing content.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/mrofflinedev/COASTAL-BREEZE-HOTEL-" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <h3>Personal Portfolio</h3>
+        <p>
+          My developer portfolio presenting my profile, services, project work, contact details, and community involvement.
+        </p>
+        <div class="project-links">
+          <a href="https://mrofflinedev.github.io/personal-portfolio/" target="_blank" rel="noopener noreferrer">Live Portfolio</a>
+          <a href="https://github.com/mrofflinedev/personal-portfolio" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 Collins Wawire. All rights reserved.</p>
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://www.facebook.com/CollinsWise" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://github.com/mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.youtube.com/@mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.tiktok.com/@mrofflinedev" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://wa.me/254796943289" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
