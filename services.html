@@ -18,10 +18,6 @@
   <link rel="stylesheet" href="styles.css">
   <style>
     .services-section {
-      min-height: calc(100vh - 70px);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
       padding: 55px 0 70px;
     }
 
@@ -34,8 +30,13 @@
       padding-bottom: 35px;
     }
 
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
     .service-card {
-      max-width: 760px;
       border: 1px solid rgba(63, 162, 246, 0.35);
       border-radius: 12px;
       padding: 32px;
@@ -69,12 +70,12 @@
     }
 
     @media (max-width: 900px) {
-      .service-card ul {
+      .services-grid {
         grid-template-columns: 1fr;
       }
 
-      .services-section {
-        justify-content: flex-start;
+      .service-card ul {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -102,20 +103,72 @@
       Practical digital solutions built with strong engineering, clear business thinking, and real-world usability.
     </p>
 
-    <article class="service-card">
-      <h3>Full-Stack Web Development</h3>
-      <p>
-        I design and build responsive, secure, and scalable web applications using Python and Django, with clean HTML/CSS interfaces and MySQL-backed data systems. My approach combines modern software development with analytical thinking shaped by my Economics with IT studies and experience with public finance and revenue systems.
-      </p>
-      <ul>
-        <li>Custom websites and web applications</li>
-        <li>Backend development with Django</li>
-        <li>Responsive HTML/CSS interfaces</li>
-        <li>MySQL database integration</li>
-        <li>Git-based version control</li>
-        <li>Deployment to Vercel</li>
-      </ul>
-    </article>
+    <div class="services-grid">
+      <article class="service-card">
+        <h3>Full-Stack Web Development</h3>
+        <p>
+          Responsive web applications built with Python, Django, HTML/CSS, and MySQL, combining user-friendly interfaces with practical backend functionality.
+        </p>
+        <ul>
+          <li>Custom websites and web applications</li>
+          <li>Backend development with Django</li>
+          <li>Responsive HTML/CSS interfaces</li>
+          <li>MySQL database integration</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>Frontend Development</h3>
+        <p>
+          Clean, accessible web interfaces that help your business or project present information clearly and work smoothly across screen sizes.
+        </p>
+        <ul>
+          <li>Responsive page layouts</li>
+          <li>Business and portfolio websites</li>
+          <li>Interface updates and improvements</li>
+          <li>Cross-device presentation</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>Backend & API Development</h3>
+        <p>
+          Application logic and API development to connect interfaces with data and support the workflows your project needs.
+        </p>
+        <ul>
+          <li>Python and Django backend features</li>
+          <li>API development and integration</li>
+          <li>Data handling with MySQL</li>
+          <li>Git-based project collaboration</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>Business & Management Systems</h3>
+        <p>
+          Purpose-built digital tools for organizing information and supporting day-to-day operations, informed by my exposure to public finance and revenue systems.
+        </p>
+        <ul>
+          <li>Workflow-focused web applications</li>
+          <li>Structured data and record management</li>
+          <li>Practical, user-centered features</li>
+          <li>Requirements shaped around real operations</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>Deployment & Website Support</h3>
+        <p>
+          Help getting a finished website online and keeping it useful as your content and needs change.
+        </p>
+        <ul>
+          <li>Deployment to Vercel</li>
+          <li>Git-based version control setup</li>
+          <li>Content and layout updates</li>
+          <li>Basic troubleshooting and maintenance</li>
+        </ul>
+      </article>
+    </div>
   </main>
   <footer id="footer">
     <div class="footer-content">
